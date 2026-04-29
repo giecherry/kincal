@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(248, 175, 166, 0.32), transparent 30rem),
+    radial-gradient(circle at 85% 8%, rgba(159, 190, 168, 0.26), transparent 28rem),
+    linear-gradient(180deg, #fffaf0 0%, #fff8ed 42%, #fffdf8 100%);
+  color: #243036;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+::selection {
+  background: #f7c873;
+  color: #243036;
+}
+
+.focus-ring {
+  @apply focus:outline-none focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-ivory;
+}
